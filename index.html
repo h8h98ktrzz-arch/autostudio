@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AUTO STUDIO — демонстрационный сайт премиального детейлинга. Услуги, ориентировочные цены и калькулятор стоимости.">
+<title>AUTO STUDIO — Искусство детейлинга</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="header">
+  <div class="wrap nav">
+    <a class="logo" href="#main" aria-label="Auto Studio, главная"><span class="mark">A<span>/</span>S</span><span>AUTO<span class="gold">STUDIO</span><small>DETAILING ATELIER</small></span></a>
+    <button class="menu" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+    <nav id="nav-links" aria-label="Основная навигация"><a href="#services">Услуги</a><a href="#about">Подход</a><a href="#gallery">Галерея</a><a href="#calculator">Калькулятор</a><a href="#contacts">Контакты</a></nav>
+    <a class="button outline nav-cta" href="#booking">Запись <span>↗</span></a>
+  </div>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-art" aria-hidden="true"><svg viewBox="0 0 900 560" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="metal" x2="0" y2="1"><stop stop-color="#9b9c9e"/><stop offset=".45" stop-color="#363b40"/><stop offset="1" stop-color="#101114"/></linearGradient><linearGradient id="glass" x2="0" y2="1"><stop stop-color="#54606b"/><stop offset="1" stop-color="#10151c"/></linearGradient></defs><ellipse cx="464" cy="460" rx="380" ry="32" fill="#050505"/><path d="M78 390 Q85 336 174 312 L286 284 Q352 205 456 203 L561 208 Q628 214 703 299 L788 323 Q833 340 840 400 L812 443 L98 443 Z" fill="url(#metal)" stroke="#777" stroke-width="2"/><path d="M306 282 Q369 224 455 225 L554 230 Q612 235 667 287 Z" fill="url(#glass)" stroke="#8b8b8b"/><path d="M477 226 L489 286" stroke="#777" stroke-width="5"/><path d="M110 349 L231 319 L210 340 L115 365Z" fill="#f1dfb3"/><path d="M713 320 L800 344 L805 356 L725 338Z" fill="#b84541"/><path d="M125 390 Q450 340 765 381" fill="none" stroke="#aeb0b1" opacity=".4"/><g fill="#0c0c0d" stroke="#505055" stroke-width="5"><circle cx="235" cy="423" r="68"/><circle cx="700" cy="423" r="68"/></g><g fill="#696a6c" stroke="#242424" stroke-width="8"><circle cx="235" cy="423" r="43"/><circle cx="700" cy="423" r="43"/></g><g fill="#111"><circle cx="235" cy="423" r="15"/><circle cx="700" cy="423" r="15"/></g></svg></div>
+  <img class="hero-photo remote-photo"
+     src="images/ferrari.jpg"
+     alt="Красный Ferrari"
+     fetchpriority="high">
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="wrap hero-content"><p class="eyebrow"><span></span> ПРЕМИАЛЬНЫЙ ДЕТЕЙЛИНГ <span class="tag">ДЕМО</span></p>
+    <h1 id="hero-title">Твой автомобиль.<br>Наше <em>мастерство.</em></h1>
+    <p class="lead">Восстановление блеска, защита кузова и безупречный уход за автомобилем. Эстетика, которую хочется сохранить.</p>
+    <div class="actions"><a class="button primary" href="#booking">Записаться <span>↗</span></a><a class="button outline" href="#calculator">Рассчитать стоимость</a></div>
+    <div class="hero-note"><span class="line" aria-hidden="true"></span> AUTO STUDIO / КОНЦЕПТ САЙТА <span class="line" aria-hidden="true"></span></div>
+  </div>
+</section>
+<div class="strip"><div class="wrap strip-inner"><span>01 / ВОССТАНОВЛЕНИЕ</span><span>02 / ЗАЩИТА</span><span>03 / УХОД</span></div></div>
+<section class="section wrap" id="services">
+ <div class="section-head"><div><p class="eyebrow"><span></span> 01 / УСЛУГИ</p><h2>Больше, чем <em>мойка.</em></h2></div><p>Выберите подходящий уровень ухода. Цены примерные, для демонстрации сайта.</p></div>
+ <div class="service-grid">
+  <article class="service service--polish"><div class="service-media" aria-hidden="true"><span class="service-placeholder">✧</span><img class="remote-photo" src="images/polish.jpg" alt="" loading="lazy" decoding="async" width="960" height="600"></div><div class="service-top"><span>01</span><span class="symbol">✧</span></div><h3>Полировка кузова</h3><p>Восстановление глубины цвета и устранение мелких дефектов лакокрасочного покрытия.</p><div class="service-bottom"><strong>от 15 000 ₽</strong><button type="button" class="text-button" data-service="polish" aria-label="Рассчитать полировку">↗</button></div></article>
+  <article class="service service--ceramic"><div class="service-media" aria-hidden="true"><span class="service-placeholder">◇</span><img class="remote-photo" src="images/ceramic.jpg" alt="" loading="lazy" decoding="async" width="960" height="600"></div><div class="service-top"><span>02</span><span class="symbol">◇</span></div><h3>Керамическая защита</h3><p>Защитное покрытие для выраженного блеска и облегчения последующего ухода.</p><div class="service-bottom"><strong>от 30000 ₽</strong><button type="button" class="text-button" data-service="ceramic" aria-label="Рассчитать керамическую защиту">↗</button></div></article>
+  <article class="service service--interior"><div class="service-media" aria-hidden="true"><span class="service-placeholder">◎</span><img class="remote-photo" src="images/interior.jpg" alt="" loading="lazy" decoding="async" width="960" height="600"></div><div class="service-top"><span>03</span><span class="symbol">◎</span></div><h3>Химчистка салона</h3><p>Комплексная очистка текстиля, кожи и внутренних поверхностей автомобиля.</p><div class="service-bottom"><strong>от 11000 ₽</strong><button type="button" class="text-button" data-service="interior" aria-label="Рассчитать химчистку">↗</button></div></article>
+
+<article class="service">
+    <div class="service-media" aria-hidden="true">
+        <span class="service-placeholder">◇</span>
+        <img class="remote-photo"
+             src="images/film.jpg"
+             alt=""
+             loading="lazy"
+             width="960"
+             height="600">
+    </div>
+
+    <div class="service-top">
+        <span>04</span>
+        <span class="symbol">◇</span>
+    </div>
+
+    <h3>Защитная плёнка</h3>
+
+    <p>Защита кузова от мелких царапин и сколов.</p>
+
+    <div class="service-bottom">
+        <strong>от 20 000 ₽</strong>
+        <button type="button"
+                class="text-button"
+                data-service="film"
+                aria-label="Рассчитать защитную плёнку">↗</button>
+    </div>
+</article>
+
+ </div>
+</section>
+<section class="section about" id="about"><div class="wrap about-grid"><div><p class="eyebrow"><span></span> 02 / НАШ ПОДХОД</p><h2>Уважение к<br><em>автомобилю.</em></h2><p class="muted">Концепция студии строится вокруг внимательного отношения к материалам, индивидуального подбора услуг и прозрачной оценки стоимости.</p><a href="#booking" class="inline-link">Обсудить задачу ↗</a></div><div class="principles"><article><span>01</span><div><h3>Индивидуальный подход</h3><p>Подбор процедур с учётом состояния автомобиля.</p></div></article><article><span>02</span><div><h3>Внимание к деталям</h3><p>Бережная работа с кузовом и интерьером.</p></div></article><article><span>03</span><div><h3>Прозрачность</h3><p>Предварительная оценка стоимости до начала работ.</p></div></article></div></div></section>
+<section class="section wrap" id="gallery"><div class="section-head"><div><p class="eyebrow"><span></span> 03 / ГАЛЕРЕЯ</p><h2>Характер <em>в кадре.</em></h2></div><p>Иллюстративные фотографии автомобилей, не реальные работы студии.</p></div>
+<div class="gallery-grid">
+ <figure class="gallery-card"><div class="photo-frame"><span class="photo-fallback" aria-hidden="true">911 / GT3</span><img class="remote-photo" loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/2021_Black_Porsche_911_GT3_992_HCC21.jpg/1280px-2021_Black_Porsche_911_GT3_992_HCC21.jpg" alt="Чёрный Porsche 911 GT3 с золотой полосой" referrerpolicy="no-referrer"></div><figcaption><span>PORSCHE 911 GT3</span><small>01 / EXTERIOR</small></figcaption></figure>
+ <figure class="gallery-card"><div class="photo-frame"><span class="photo-fallback" aria-hidden="true">AMG / GT</span><img class="remote-photo" loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Mercedes-AMG_GT_Mansory_at_Geneva_2016%2C_front.jpg/1280px-Mercedes-AMG_GT_Mansory_at_Geneva_2016%2C_front.jpg" alt="Серебристый Mercedes-AMG GT Mansory" referrerpolicy="no-referrer"></div><figcaption><span>MERCEDES-AMG GT</span><small>02 / FINISH</small></figcaption></figure>
+ <figure class="gallery-card"><div class="photo-frame"><span class="photo-fallback" aria-hidden="true">AMG / 24</span><img class="remote-photo" loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/2024_Mercedes_AMG_GT.jpg/1280px-2024_Mercedes_AMG_GT.jpg" alt="Mercedes-AMG GT в красно-жёлтой ливрее" referrerpolicy="no-referrer"></div><figcaption><span>AMG GT / 2024</span><small>03 / DETAILS</small></figcaption></figure>
+</div></section>
+<section class="section calc-section" id="calculator"><div class="wrap calc-grid"><div><p class="eyebrow"><span></span> 04 / КАЛЬКУЛЯТОР</p><h2>Ваш автомобиль.<br><em>Ваш выбор.</em></h2><p class="muted">Выберите услуги и класс автомобиля. Расчёт выполняется прямо на странице и не требует сервера.</p><p class="fine">Демонстрационные тарифы. Итоговая стоимость зависит от осмотра автомобиля.</p></div><div class="calculator panel"><label for="car-class">Класс автомобиля</label><select id="car-class"><option value="1">Седан / купе</option><option value="1.2">Кроссовер (+20%)</option><option value="1.4">Внедорожник (+40%)</option></select><fieldset><legend>Выберите услуги</legend><label class="check"><input type="checkbox" value="polish" checked><span>Полировка кузова</span><b>15 000 ₽</b></label><label class="check"><input type="checkbox" value="ceramic"><span>Керамическая защита</span><b>30000 ₽</b></label><label class="check"><input type="checkbox" value="interior"><span>Химчистка салона</span><b>11000 ₽</b></label><label class="check">
+    <input type="checkbox" value="film">
+    <span>Защитная плёнка</span>
+    <b>20 000 ₽</b>
+</label></fieldset><div class="total"><span>Предварительная стоимость</span><output id="total" aria-live="polite">15 000 ₽</output></div><button class="button primary wide" id="use-estimate" type="button">Перейти к записи ↗</button></div></div></section>
+<section class="section wrap" id="booking"><div class="booking-grid"><div><p class="eyebrow"><span></span> 05 / ЗАПИСЬ</p><h2>Начните с <em>деталей.</em></h2><p class="muted">Заполните учебную форму, чтобы проверить её работу. Не вводите реальные персональные данные.</p><div class="notice">ДЕМО-РЕЖИМ · форма ничего не отправляет и не сохраняет.</div></div><form class="panel booking-form" id="booking-form"><div class="form-row"><div><label for="name">Имя (пример)</label><input id="name" placeholder="Тест" required maxlength="60" autocomplete="off"></div><div><label for="phone">Телефон (пример)</label><input id="phone" type="tel" placeholder="+7 000 000-00-00" pattern="[+0-9\s\(\)\-]{7,25}" title="От 7 до 25 символов: цифры, пробелы, плюс, скобки и дефис" required autocomplete="off"></div></div><label for="vehicle">Автомобиль</label><input id="vehicle" placeholder="Например, Porsche 911" maxlength="100" autocomplete="off"><label for="request">Выбранные услуги / комментарий</label><textarea id="request" rows="4" maxlength="600" placeholder="Что хотите сделать?"></textarea><button class="button primary wide" type="submit">Проверить форму ↗</button><p class="fine">Для реальных заявок необходимо подключить сервер и оформить обработку персональных данных.</p><p id="form-status" role="status" class="form-status" hidden></p></form></div></section>
+<section class="section contacts" id="contacts"><div class="wrap contact-grid"><div><p class="eyebrow"><span></span> 06 / КОНТАКТЫ</p><h2>Будем <em>на связи.</em></h2></div><div class="contact-info"><p><span>Адрес</span> Будет добавлен владельцем</p><p><span>Телефон</span> Будет добавлен владельцем</p><p><span>Режим работы</span> Будет добавлен владельцем</p><a class="button outline" href="#booking">К форме записи ↗</a></div></div></section>
+</main>
+<footer class="wrap footer"><a class="logo" href="#main"><span class="mark">A<span>/</span>S</span><span>AUTO<span class="gold">STUDIO</span><small>DETAILING ATELIER</small></span></a><p>Учебный проект · не действующая компания</p><details><summary>Источники фотографий</summary><p><a href="https://commons.wikimedia.org/wiki/File:2021_Black_Porsche_911_GT3_992_HCC21.jpg">Porsche — MrWalkr</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GT_Mansory_at_Geneva_2016,_front.jpg">AMG Mansory — The Car Spy</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>; <a href="https://commons.wikimedia.org/wiki/File:2024_Mercedes_AMG_GT.jpg">AMG 2024 — Calreyn88</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>. Отображение с кадрированием и затемнением.</p></details></footer>
+</body></html>
